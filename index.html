@@ -1,0 +1,213 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Noorain Baby Closet — Baby Clothes in Karachi | Newborn to 5 Years</title>
+<meta name="description" content="Noorain Baby Closet Karachi: soft baby clothes, newborn sets, girls frocks, boys kurtas, winter wear and essentials. Sample demo website.">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:'Segoe UI',system-ui,Arial,sans-serif;color:#4a3550;background:#fff9f5;overflow-x:hidden}
+a{color:inherit;text-decoration:none}.wrap{max-width:1180px;margin:auto;padding:0 18px}
+.sale{background:linear-gradient(90deg,#ff8fab,#ffb3c6,#ffd6a5);color:#5b2140;text-align:center;padding:9px 12px;font-size:14px;font-weight:600}
+.sale a{text-decoration:underline}
+header{position:sticky;top:0;z-index:50;background:rgba(255,249,245,.92);backdrop-filter:blur(8px);border-bottom:2px dashed #ffd6e0}
+nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 0;flex-wrap:wrap}
+.logo{font-size:26px;font-weight:800;color:#c94f7c}.logo span{color:#2a9d8f}.logo small{display:block;font-size:11px;letter-spacing:3px;color:#9a7b8f;font-weight:600}
+.links{display:flex;gap:20px;font-weight:600;font-size:15px;flex-wrap:wrap}.links a:hover{color:#c94f7c}
+.btn{display:inline-block;background:linear-gradient(135deg,#ff8fab,#c94f7c);color:#fff;border:0;padding:13px 26px;border-radius:999px;font-weight:700;font-size:15px;cursor:pointer;box-shadow:0 10px 22px rgba(201,79,124,.35);transition:.25s}
+.btn:hover{transform:translateY(-3px) scale(1.02)}.btn.mint{background:linear-gradient(135deg,#57ccb8,#2a9d8f);box-shadow:0 10px 22px rgba(42,157,143,.35)}
+.hero{position:relative;padding:54px 0 70px;background:radial-gradient(circle at 12% 20%,#ffe3ec 0 180px,transparent 181px),radial-gradient(circle at 88% 12%,#d8f3ee 0 160px,transparent 161px),radial-gradient(circle at 78% 88%,#fff0c9 0 190px,transparent 191px),linear-gradient(160deg,#fff5f8,#f2fbf8 60%,#fffaf0)}
+.bubble{position:absolute;border-radius:50%;opacity:.55;animation:float 6s ease-in-out infinite;pointer-events:none}
+@keyframes float{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-22px) rotate(8deg)}}
+.heroGrid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;perspective:1200px}
+.tag{display:inline-block;background:#fff;border:2px dashed #ff8fab;color:#c94f7c;padding:6px 16px;border-radius:999px;font-weight:700;font-size:13px;letter-spacing:1px}
+h1{font-size:clamp(38px,6vw,64px);line-height:1.08;margin:18px 0;color:#50304d}h1 em{color:#c94f7c;font-style:normal}h1 .mint{color:#2a9d8f}
+.lead{font-size:18px;line-height:1.65;color:#6d5570;max-width:540px}
+.heroBtns{display:flex;gap:14px;margin:26px 0;flex-wrap:wrap}
+.stats{display:flex;gap:26px;flex-wrap:wrap}.stats b{font-size:24px;color:#c94f7c;display:block}.stats span{font-size:13px;color:#8a6d85}
+.stage{position:relative;transform-style:preserve-3d;transition:transform .2s ease-out}
+.arch{width:72%;margin:auto;display:block;border-radius:999px 999px 28px 28px;border:8px solid #fff;box-shadow:0 34px 60px rgba(160,90,120,.35);aspect-ratio:3/4.1;object-fit:cover;transform:translateZ(30px)}
+.mini{position:absolute;width:42%;border:6px solid #fff;border-radius:22px;box-shadow:0 22px 40px rgba(90,90,140,.3);object-fit:cover;animation:float 7s ease-in-out infinite}
+.mini.a{left:-4%;bottom:6%;aspect-ratio:4/3;transform:rotate(-6deg) translateZ(70px)}
+.mini.b{right:-3%;top:4%;aspect-ratio:3/4;transform:rotate(6deg) translateZ(60px);animation-delay:1.2s}
+.badge{position:absolute;right:2%;bottom:-4%;background:#fff;border-radius:20px;padding:12px 18px;box-shadow:0 18px 34px rgba(160,90,120,.3);font-weight:800;color:#c94f7c;transform:translateZ(90px) rotate(-3deg);animation:float 5s ease-in-out infinite}
+.badge small{display:block;color:#8a6d85;font-weight:600}
+.ribbon{background:#50304d;color:#ffe3ec;overflow:hidden;padding:11px 0;font-weight:700;letter-spacing:1px;white-space:nowrap}
+.ribbon div{display:inline-block;animation:slide 26s linear infinite}@keyframes slide{to{transform:translateX(-50%)}}
+section{padding:64px 0}h2{font-size:clamp(28px,4vw,40px);text-align:center;color:#50304d}h2 em{color:#c94f7c;font-style:normal}
+.sub{text-align:center;color:#8a6d85;margin:10px auto 34px;max-width:620px;line-height:1.6}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px}
+.cat{background:#fff;border-radius:24px;padding:26px 16px;text-align:center;cursor:pointer;border:2px solid transparent;box-shadow:0 12px 26px rgba(170,110,140,.14);transition:.25s;font-weight:700}
+.cat:hover{transform:translateY(-6px) rotate(-1deg);border-color:#ffb3c6}.cat .ic{font-size:38px;display:block;margin-bottom:8px}.cat small{color:#9a7b8f;font-weight:600}
+.shop{background:linear-gradient(180deg,#fff5f8,#fff)}
+.tools{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-bottom:14px}
+.tools input,.tools select{padding:13px 18px;border-radius:999px;border:2px solid #ffd6e0;background:#fff;font-size:15px;min-width:200px;color:#4a3550}
+.chips{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-bottom:30px}
+.chip{padding:9px 20px;border-radius:999px;border:2px solid #ffd6e0;background:#fff;cursor:pointer;font-weight:700;color:#8a5a72;transition:.2s}
+.chip.on,.chip:hover{background:#c94f7c;color:#fff;border-color:#c94f7c}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(248px,1fr));gap:24px;perspective:1000px}
+.card{background:#fff;border-radius:26px;overflow:hidden;box-shadow:0 14px 30px rgba(170,110,140,.16);transition:transform .18s ease-out,box-shadow .25s;transform-style:preserve-3d}
+.card:hover{box-shadow:0 26px 46px rgba(170,110,140,.3)}
+.card img{width:100%;aspect-ratio:4/4.4;object-fit:cover;display:block}
+.card .bd{padding:18px}.pill{display:inline-block;background:#e7f7f3;color:#1f7a6d;font-size:12px;font-weight:800;padding:4px 12px;border-radius:999px}
+.card h3{margin:10px 0 4px;font-size:18px}.age{color:#9a7b8f;font-size:13px;font-weight:600}
+.card p{color:#6d5570;font-size:14px;line-height:1.55;margin:8px 0 14px;min-height:42px}
+.price{font-size:21px;font-weight:800;color:#c94f7c}.price s{color:#b89cae;font-size:15px;font-weight:600;margin-left:6px}
+.card .btn{width:100%;margin-top:14px;padding:12px}
+.none{text-align:center;color:#8a6d85;padding:40px;font-size:17px;display:none}
+.why{background:linear-gradient(150deg,#e9f9f5,#fff5f8)}
+.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.feat{background:rgba(255,255,255,.85);border-radius:24px;padding:28px;box-shadow:0 12px 26px rgba(90,140,130,.14)}
+.feat .ic{font-size:36px}.feat h3{margin:12px 0 8px}.feat p{color:#6d5570;line-height:1.6;font-size:15px}
+table{width:100%;max-width:760px;margin:auto;border-collapse:collapse;background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 14px 30px rgba(170,110,140,.16)}
+th{background:#c94f7c;color:#fff;padding:14px}td{padding:13px;text-align:center;border-top:1px solid #ffe3ec}tr:nth-child(even) td{background:#fff7fa}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:20px}
+.quote{background:#fff;border-radius:24px;padding:28px;box-shadow:0 12px 26px rgba(170,110,140,.14)}
+.stars{color:#f4a261;letter-spacing:3px}.quote p{line-height:1.65;color:#5d4760;margin:12px 0}.quote b{color:#c94f7c}
+.enquiry{background:linear-gradient(160deg,#50304d,#7a3b5e);color:#fff;border-radius:0}
+.enquiry h2{color:#fff}.enquiry .sub{color:#f3cdd9}
+.formGrid{display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:start}
+form{background:#fff;color:#4a3550;border-radius:28px;padding:30px;box-shadow:0 30px 60px rgba(0,0,0,.3)}
+form label{font-weight:700;font-size:14px;display:block;margin:14px 0 6px}
+form input,form select,form textarea{width:100%;padding:13px 16px;border:2px solid #ffd6e0;border-radius:14px;font-size:15px;font-family:inherit}
+form input:focus,form select:focus,form textarea:focus{outline:2px solid #ff8fab;border-color:transparent}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}form .btn{width:100%;margin-top:20px}
+.note{font-size:13px;color:#9a7b8f;margin-top:12px;line-height:1.5}
+.infoCard{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:24px;padding:26px;margin-bottom:18px;line-height:1.7}
+.infoCard h3{margin-bottom:8px}.infoCard a{color:#ffd6a5;font-weight:700}
+#myList{margin-top:8px}.mine{background:#e7f7f3;border-radius:14px;padding:12px 16px;margin-top:10px;font-size:14px;line-height:1.55}
+footer{background:#38213a;color:#e8cfe0;padding:44px 0 26px;text-align:center;line-height:1.8}
+footer .logo{color:#ffb3c6}footer a{color:#ffd6a5;font-weight:700}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,120px);background:#2a9d8f;color:#fff;padding:15px 26px;border-radius:999px;font-weight:700;box-shadow:0 18px 36px rgba(0,0,0,.3);transition:.4s;z-index:99;max-width:92vw;text-align:center}
+.toast.show{transform:translate(-50%,0)}
+@media(max-width:860px){.heroGrid,.formGrid{grid-template-columns:1fr}.arch{width:82%}.mini.a{left:0}.mini.b{right:0}.links{display:none}.row{grid-template-columns:1fr}}
+</style><script src="pics1.js"></script><script src="pics2.js"></script><script src="pics3.js"></script><script src="pics4.js"></script><script src="pics5.js"></script><script src="pics6.js"></script><script src="pics7.js"></script><script src="pics8.js"></script><script src="pics9.js"></script><script src="pics10.js"></script><script src="pics11.js"></script><script src="pics12.js"></script><script src="pics13.js"></script><script src="pics14.js"></script><script src="pics15.js"></script><script>(function(){function fix(){if(!window.__P)return;document.querySelectorAll('img').forEach(function(el){var s=el.getAttribute('src')||'';var m=s.match(/__PIC(\d+)__/);if(m&&window.__P[m[1]])el.src=window.__P[m[1]];});document.querySelectorAll('[style]').forEach(function(el){var s=el.getAttribute('style')||'';var m=s.match(/__PIC(\d+)__/);if(m&&window.__P[m[1]])el.style.backgroundImage='url('+window.__P[m[1]]+')';});}document.addEventListener('DOMContentLoaded',function(){fix();new MutationObserver(fix).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['src','style']});setInterval(fix,800);});})();</script></head><body>
+<div class="sale">Sample demo website by Ghazia — want a baby shop website like this? Email <a href="mailto:ghaziakhan0525@gmail.com">ghaziakhan0525@gmail.com</a></div>
+<header><div class="wrap"><nav>
+<a class="logo" href="#top">Noorain <span>Baby Closet</span><small>KARACHI • NEWBORN TO 5 YEARS</small></a>
+<div class="links"><a href="#shop">Shop</a><a href="#why">Why Us</a><a href="#sizes">Size Guide</a><a href="#reviews">Reviews</a><a href="#enquiry">Enquiry</a></div>
+<a class="btn" href="#enquiry">Order Enquiry</a></nav></div></header>
+
+<div class="hero" id="top">
+<div class="bubble" style="width:70px;height:70px;background:#ffb3c6;left:5%;top:14%"></div>
+<div class="bubble" style="width:44px;height:44px;background:#a8e6d5;left:44%;top:8%;animation-delay:1s"></div>
+<div class="bubble" style="width:56px;height:56px;background:#ffe29a;right:6%;bottom:16%;animation-delay:2s"></div>
+<div class="bubble" style="width:30px;height:30px;background:#bde0fe;left:14%;bottom:10%;animation-delay:.5s"></div>
+<div class="wrap heroGrid">
+<div>
+<span class="tag">★ SOFT • SAFE • SAMPLE PRICES IN RS</span>
+<h1>Tiny clothes,<br><em>big softness</em> for<br>your <span class="mint">little one</span></h1>
+<p class="lead">From newborn bodysuits and swaddle wraps to Eid kurtas, party frocks and cosy winter knits — gentle fabrics, honest sample rates and sizes from 0 months to 5 years.</p>
+<div class="heroBtns"><a class="btn" href="#shop">Shop the Collection</a><a class="btn mint" href="#sizes">Check Sizes</a></div>
+<div class="stats"><div><b>18</b><span>sample styles</span></div><div><b>0–5 yrs</b><span>age range</span></div><div><b>Rs 650+</b><span>starting price</span></div><div><b>Karachi</b><span>sample store</span></div></div>
+</div>
+<div class="stage tilt" id="stage">
+<img class="arch" src="__PIC0__" alt="Baby clothes hanging neatly in a nursery closet">
+<img class="mini a" src="__PIC1__" alt="Stacks of folded pastel baby clothes">
+<img class="mini b" src="__PIC2__" alt="Newborn baby clothes and essentials flat lay">
+<div class="badge">Newborn sets from Rs 1,450<small>sample rates — enquire below</small></div>
+</div></div></div>
+<div class="ribbon"><div id="ribbon"></div></div>
+
+<section><div class="wrap"><h2>Shop by <em>little need</em></h2><p class="sub">Tap a category to filter the collection instantly.</p>
+<div class="cats" id="cats"></div></div></section>
+
+<section class="shop" id="shop"><div class="wrap">
+<h2>The <em>Collection</em></h2><p class="sub">Sample catalogue with sample rates in Pakistani Rupees. Search, filter by category, or sort by price — then send an enquiry for your favourite piece.</p>
+<div class="tools"><input id="q" type="search" placeholder="Search: frock, kurta, socks…">
+<select id="sort"><option value="feat">Sort: Featured</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option><option value="name">Name A–Z</option></select>
+<select id="maxp"><option value="99999">Any price</option><option value="1000">Under Rs 1,000</option><option value="2000">Under Rs 2,000</option><option value="3000">Under Rs 3,000</option></select></div>
+<div class="chips" id="chips"></div>
+<div class="grid" id="grid"></div><p class="none" id="none">No items match — try a different search or category.</p>
+</div></section>
+
+<section class="why" id="why"><div class="wrap"><h2>Why parents <em>choose us</em></h2><p class="sub">Sample service promises for this demo shop.</p>
+<div class="feats">
+<div class="feat"><span class="ic">🧸</span><h3>Gentle on Skin</h3><p>Soft cotton and fleece picks with flat seams and nickel-free snaps, chosen for newborn skin.</p></div>
+<div class="feat"><span class="ic">📏</span><h3>True Sizes</h3><p>Clear age and size guide below, plus easy size exchange on unworn pieces (sample policy).</p></div>
+<div class="feat"><span class="ic">🎁</span><h3>Gift Ready</h3><p>Aaqiqah, baby-shower and Eid gift wrapping with a handwritten note on request.</p></div>
+<div class="feat"><span class="ic">🚚</span><h3>Karachi Delivery</h3><p>Sample delivery across Karachi in 2–3 days; confirm charges on enquiry before ordering.</p></div>
+</div></div></section>
+
+<section id="sizes"><div class="wrap"><h2>Simple <em>Size Guide</em></h2><p class="sub">Sample guide — when between sizes, choose the bigger one; babies grow fast!</p>
+<table><tr><th>Size</th><th>Age</th><th>Weight</th><th>Height</th></tr>
+<tr><td>NB</td><td>0–3 months</td><td>3–6 kg</td><td>55–62 cm</td></tr>
+<tr><td>S</td><td>3–9 months</td><td>6–9 kg</td><td>62–72 cm</td></tr>
+<tr><td>M</td><td>9–18 months</td><td>9–11 kg</td><td>72–82 cm</td></tr>
+<tr><td>L</td><td>18–36 months</td><td>11–14 kg</td><td>82–96 cm</td></tr>
+<tr><td>XL</td><td>3–5 years</td><td>14–18 kg</td><td>96–110 cm</td></tr></table></div></section>
+
+<section id="reviews" style="background:#fff7fa"><div class="wrap"><h2>Happy <em>parents</em></h2><p class="sub">Sample reviews for demonstration.</p>
+<div class="quotes">
+<div class="quote"><div class="stars">★★★★★</div><p>“The bodysuit duo stayed soft after many washes and the snaps never irritated my newborn's skin.”</p><b>Sumbul Raza</b> — Clifton (sample review)</div>
+<div class="quote"><div class="stars">★★★★★</div><p>“Ordered the teal shalwar kameez for Eid. The embroidery looked even prettier in person.”</p><b>Tehreem Aslam</b> — Gulshan (sample review)</div>
+<div class="quote"><div class="stars">★★★★☆</div><p>“Kurta pajama fit my 3-year-old perfectly. Size guide made choosing easy.”</p><b>Farheen Javed</b> — North Nazimabad (sample review)</div>
+</div></div></section>
+
+<section class="enquiry" id="enquiry"><div class="wrap">
+<h2>Send an <em style="color:#ffb3c6">Enquiry</em></h2><p class="sub">Pick an item, size and quantity. This demo saves your enquiry only in this browser — real orders need a backend, which can be added for a live shop.</p>
+<div class="formGrid">
+<form id="form">
+<label>Choose item</label><select id="item" required></select>
+<div class="row"><div><label>Size</label><select id="size"><option>NB (0–3m)</option><option>S (3–9m)</option><option selected>M (9–18m)</option><option>L (18–36m)</option><option>XL (3–5y)</option></select></div>
+<div><label>Quantity</label><input id="qty" type="number" min="1" max="20" value="1" required></div></div>
+<div class="row"><div><label>Your name</label><input id="name" required placeholder="e.g. Ayesha Khan"></div>
+<div><label>Mobile / WhatsApp</label><input id="phone" required placeholder="03xx-xxxxxxx"></div></div>
+<label>Message (colour, delivery area…)</label><textarea id="msg" rows="3" placeholder="Anything we should know?"></textarea>
+<button class="btn" type="submit">Send Enquiry</button>
+<p class="note">Sample form: enquiries are stored in this browser only (localStorage) and are not sent to a server. For a real shop website, contact Ghazia at ghaziakhan0525@gmail.com.</p>
+<div id="myList"></div>
+</form>
+<div>
+<div class="infoCard"><h3>🏪 Visit (sample)</h3>Noorain Baby Closet<br>Main Boulevard, Gulberg, Karachi<br>Mon–Sat, 11am–9pm (sample hours)</div>
+<div class="infoCard"><h3>✉️ Website by Ghazia</h3>Want this website for your own baby shop with real orders?<br><a href="mailto:ghaziakhan0525@gmail.com">ghaziakhan0525@gmail.com</a></div>
+<div class="infoCard"><h3>💡 Good to know</h3>All items, prices, reviews and shop details on this page are sample data for demonstration.</div>
+</div></div></div></section>
+
+<footer><div class="wrap"><div class="logo">Noorain Baby Closet</div>
+<p>Sample demo website • Prices in Rs are sample rates • Enquiries save in this browser only</p>
+<p>Website design enquiry: <a href="mailto:ghaziakhan0525@gmail.com">ghaziakhan0525@gmail.com</a></p></div></footer>
+<div class="toast" id="toast"></div>
+<script>
+const ITEMS=[{"img": "__PIC3__", "name": "Cream & Sky Bodysuit Duo", "cat": "Newborn", "age": "0\u201312 months", "price": 1450, "old": 1800, "desc": "Two long-sleeve cotton bodysuits with snap buttons for quick changes."}, {"img": "__PIC4__", "name": "Floral Summer Dress", "cat": "Girls", "age": "6\u201324 months", "price": 1890, "old": 2400, "desc": "Light floral frock with flutter sleeves, soft on delicate skin."}, {"img": "__PIC5__", "name": "Check Romper & Bow-Tie Set", "cat": "Boys", "age": "3\u201324 months", "price": 2650, "old": 3200, "desc": "Smart checked romper with bow tie \u2014 aaqiqah and photo-day ready."}, {"img": "__PIC6__", "name": "Cream Knit Cardigan", "cat": "Winter", "age": "6\u201336 months", "price": 2190, "old": 2700, "desc": "Warm button-up knit that layers over any outfit."}, {"img": "__PIC7__", "name": "Pink Footed Sleep Suit", "cat": "Newborn", "age": "0\u201318 months", "price": 1650, "old": 2000, "desc": "Zip-front footed sleeper for cosy, easy nights."}, {"img": "__PIC8__", "name": "Hooded Moon-Print Swaddle Wrap", "cat": "Newborn", "age": "0\u20136 months", "price": 1990, "old": 2500, "desc": "Padded hooded wrap that keeps newborns snug and warm."}, {"img": "__PIC9__", "name": "Pink Tulle Party Frock", "cat": "Girls", "age": "1\u20134 years", "price": 3490, "old": 4300, "desc": "Layered tulle frock with satin bow for birthdays and Eid."}, {"img": "__PIC10__", "name": "Light Denim Dungaree", "cat": "Boys", "age": "1\u20134 years", "price": 2290, "old": 2800, "desc": "Classic denim overalls with adjustable straps."}, {"img": "__PIC11__", "name": "Red Bear-Ear Puffer Jacket", "cat": "Winter", "age": "1\u20134 years", "price": 3290, "old": 4100, "desc": "Hooded padded jacket with cute bear ears for cold days."}, {"img": "__PIC12__", "name": "Soft Sky Pants \u2014 Pack of 4", "cat": "Essentials", "age": "0\u201324 months", "price": 1750, "old": 2200, "desc": "Four gentle-waist pants in sky, stripe and star prints."}, {"img": "__PIC13__", "name": "Cream Tee & Blue Shorts Set", "cat": "Boys", "age": "1\u20134 years", "price": 1590, "old": 1950, "desc": "Everyday summer set in breathable cotton."}, {"img": "__PIC14__", "name": "Teal Embroidered Shalwar Kameez", "cat": "Girls", "age": "2\u20135 years", "price": 2990, "old": 3700, "desc": "Festive teal outfit with embroidery and dupatta."}, {"img": "__PIC15__", "name": "Beige Kurta Pajama", "cat": "Boys", "age": "2\u20135 years", "price": 2490, "old": 3000, "desc": "Traditional kurta with white pajama for Jummah and Eid."}, {"img": "__PIC16__", "name": "Grey Knit Hat, Mittens & Booties Set", "cat": "Winter", "age": "0\u201312 months", "price": 1350, "old": 1700, "desc": "Hand-knit-look three-piece set with bow detail."}, {"img": "__PIC17__", "name": "Pastel Ribbed Socks \u2014 4 Pairs", "cat": "Essentials", "age": "0\u201324 months", "price": 650, "old": 850, "desc": "Soft ribbed socks in cream and pink shades."}, {"img": "__PIC18__", "name": "Soft Baby Booties \u2014 Pink or Cream", "cat": "Essentials", "age": "0\u201312 months", "price": 1150, "old": 1450, "desc": "Fleece-lined first shoes with gentle grip sole."}, {"img": "__PIC19__", "name": "Cotton Bibs \u2014 Pack of 3", "cat": "Essentials", "age": "0\u201324 months", "price": 850, "old": 1100, "desc": "Absorbent floral and plain bibs with snap closure."}, {"img": "__PIC20__", "name": "Beige Hoodie Tracksuit Set", "cat": "Winter", "age": "1\u20134 years", "price": 2790, "old": 3400, "desc": "Fleece hoodie and jogger set for play-all-day comfort."}];
+const CATS=[["All","🧺","Everything"],["Newborn","👶","0–18 months"],["Girls","👗","Frocks & festive"],["Boys","👕","Rompers & kurtas"],["Winter","🧣","Knits & jackets"],["Essentials","🧦","Socks, bibs, booties"]];
+const grid=document.getElementById('grid'),chips=document.getElementById('chips'),catsEl=document.getElementById('cats');
+const q=document.getElementById('q'),sort=document.getElementById('sort'),maxp=document.getElementById('maxp'),none=document.getElementById('none');
+let cat='All';
+const rs=n=>'Rs '+n.toLocaleString('en-PK');
+document.getElementById('ribbon').textContent=('SOFT COTTON ✿ NEWBORN SETS ✿ EID KURTAS ✿ PARTY FROCKS ✿ WINTER KNITS ✿ GIFT WRAPPING ✿ ').repeat(4);
+CATS.slice(1).forEach(c=>{const d=document.createElement('div');d.className='cat';d.dataset.cat=c[0];
+ d.innerHTML='<span class="ic">'+c[1]+'</span>'+c[0]+'<br><small>'+c[2]+'</small>';catsEl.appendChild(d);});
+CATS.forEach(c=>{const b=document.createElement('button');b.className='chip'+(c[0]==='All'?' on':'');b.textContent=c[0];b.dataset.cat=c[0];chips.appendChild(b);});
+function render(){
+ let list=ITEMS.filter(i=>(cat==='All'||i.cat===cat)&&i.price<=+maxp.value&&(i.name+' '+i.cat+' '+i.desc).toLowerCase().includes(q.value.trim().toLowerCase()));
+ if(sort.value==='low')list.sort((a,b)=>a.price-b.price);if(sort.value==='high')list.sort((a,b)=>b.price-a.price);
+ if(sort.value==='name')list.sort((a,b)=>a.name.localeCompare(b.name));
+ grid.innerHTML='';none.style.display=list.length?'none':'block';
+ list.forEach(i=>{const d=document.createElement('article');d.className='card tilt';
+  d.innerHTML='<img src="'+i.img+'" alt="'+i.name+'"><div class="bd"><span class="pill">'+i.cat+'</span><h3>'+i.name+'</h3><div class="age">Age: '+i.age+'</div><p>'+i.desc+'</p><div class="price">'+rs(i.price)+'<s>'+rs(i.old)+'</s></div><button class="btn" data-enquire="'+i.name+'">Enquire for This</button></div>';
+  grid.appendChild(d);});
+ bindTilt();
+}
+function setCat(c){cat=c;document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x.dataset.cat===c));render();}
+chips.addEventListener('click',e=>{if(e.target.dataset.cat)setCat(e.target.dataset.cat);});
+catsEl.addEventListener('click',e=>{const d=e.target.closest('.cat');if(d){setCat(d.dataset.cat);document.getElementById('shop').scrollIntoView({behavior:'smooth'});}});
+[q,sort,maxp].forEach(el=>el.addEventListener('input',render));
+const itemSel=document.getElementById('item');
+ITEMS.forEach(i=>{const o=document.createElement('option');o.value=i.name;o.textContent=i.name+' — '+rs(i.price)+' ('+i.age+')';itemSel.appendChild(o);});
+grid.addEventListener('click',e=>{const b=e.target.closest('[data-enquire]');if(!b)return;
+ itemSel.value=b.dataset.enquire;document.getElementById('enquiry').scrollIntoView({behavior:'smooth'});
+ toast('Selected: '+b.dataset.enquire+' — now add your details');});
+function toast(t){const el=document.getElementById('toast');el.textContent=t;el.classList.add('show');setTimeout(()=>el.classList.remove('show'),3400);}
+function myEnquiries(){try{return JSON.parse(localStorage.getItem('noorain_enquiries')||'[]')}catch(e){return[]}}
+function showMine(){const list=myEnquiries(),box=document.getElementById('myList');
+ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));box.innerHTML=list.length?'<label>Your enquiries on this browser</label>'+list.slice(-3).reverse().map(x=>'<div class="mine"><b>'+esc(x.ref)+'</b> — '+esc(x.item)+'<br>Size '+esc(x.size)+' × '+esc(x.qty)+' • '+esc(x.name)+'</div>').join(''):'';}
+document.getElementById('form').addEventListener('submit',e=>{e.preventDefault();
+ const it=ITEMS.find(i=>i.name===itemSel.value);
+ const rec={ref:'NB-'+Math.random().toString(36).slice(2,7).toUpperCase(),item:itemSel.value,size:document.getElementById('size').value,
+ qty:+document.getElementById('qty').value,name:document.getElementById('name').value.trim(),phone:document.getElementById('phone').value.trim(),
+ msg:document.getElementById('msg').value.trim(),total:it?it.price*+document.getElementById('qty').value:0,at:new Date().toISOString()};
+ const list=myEnquiries();list.push(rec);localStorage.setItem('noorain_enquiries',JSON.stringify(list));
+ showMine();toast('Thank you '+rec.name+'! Enquiry '+rec.ref+' saved — sample total '+rs(rec.total));e.target.reset();itemSel.value=rec.item;});
+function bindTilt(){document.querySelectorAll('.tilt').forEach(el=>{
+ el.onmousemove=e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+  el.style.transform='rotateY('+(x*10)+'deg) rotateX('+(-y*10)+'deg) translateY(-4px)';};
+ el.onmouseleave=()=>{el.style.transform='';};});}
+render();showMine();bindTilt();
+</script></body></html>
